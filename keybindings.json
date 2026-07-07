@@ -1,0 +1,212 @@
+// Place your key bindings in this file to override the defaults
+[{
+    "key": "ctrl+cmd+g",
+    "command": "commandId",
+    "when": "editorTextFocus"
+},
+    {
+        "key": "cmd+shift+i s",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "quarto-insert-solution"
+        }
+    },
+    {
+        "description": "R Print last value",
+        "key": "cmd+r cmd+p",
+        "command": "workbench.action.executeCode.console",
+        "args": {
+            "langId": "r",
+            "code": ".Last.value"
+        }
+    },
+    {
+        "key": "cmd+i 2 c",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "quarto-insert-two-columns"
+        }
+    },
+    {
+        "key": "cmd+shift+i i",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "quarto-insert-image"
+        }
+    },
+    {
+        "key": "cmd+shift+i r",
+        "command": "quarto.insertCodeCell"
+    },
+    {
+        "key": "cmd+shift+i d",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "insert-fenced-div"
+        }
+    },
+    {
+        "key": "cmd+shift+i f",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "insert-fragment"
+        }
+    },
+    {
+        "key": "cmd+shift+i c b",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "quarto-insert-blue"
+        }
+    },
+    {
+        "key": "cmd+shift+i c g",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "quarto-insert-green"
+        }
+    },
+    {
+        "key": "cmd+shift+i c r",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "quarto-insert-red"
+        }
+    },
+    {
+        "key": "cmd+shift+i c f",
+        "command": "editor.action.insertSnippet",
+        "when": "editorTextFocus",
+        "args": {
+            "langId": "quarto",
+            "name": "quarto-insert-fuschia"
+        }
+    },
+    {
+        "key": "cmd+l",
+        "command": "-continue.focusContinueInput"
+    },
+    {
+        "key": "shift+cmd+l",
+        "command": "-continue.focusContinueInputWithoutClear"
+    },
+    {
+        "description": "R make target",
+        "key": "cmd+r cmd+m",
+        "command": "workbench.action.executeCode.console",
+        "args": {
+            "langId": "r",
+            "code": "targets::tar_make()"
+        }
+    },
+    {
+        "description": "R load target",
+        "command": "workbench.action.executeCode.console",
+        "key": "cmd+r cmd+l",
+        "args": {
+            "langId": "r",
+            "code": "targets::tar_load_raw(rmdocs:::get_word_or_selection())"
+        }
+    },
+    {
+        "description": "R read target",
+        "command": "workbench.action.executeCode.console",
+        "key": "cmd+r cmd+r",
+        "args": {
+            "langId": "r",
+            "code": "targets::tar_read_raw(rmdocs:::get_word_or_selection())"
+        }
+    },
+    {
+        "description": "R vector paste",
+        "command": "workbench.action.executeCode.console",
+        "key": "cmd+shift+v",
+        "args": {
+            "langId": "r",
+            "code": "datapasta::vector_paste_vertical()"
+        }
+    },
+    {
+        "key": "cmd+g cmd+s",
+        "command": "git.stage"
+    },
+    {
+        "key": "cmd+g cmd+c",
+        "command": "git.commit"
+    },
+    {
+        "key": "cmd+g cmd+p",
+        "command": "git.sync"
+    },
+    {
+        "key": "alt+cmd+v",
+        "command": "-codeium.pasteAndTranslate"
+    },
+    {
+        "key": "cmd+l cmd+l",
+        "command": "workbench.action.executeCode.console",
+        "args": {
+            "langId": "r",
+            "code": "devtools::load_all()"
+        }
+    },
+    {
+        "key": "cmd+l cmd+t",
+        "command": "testing.runAll",
+    },
+    {
+        "key": "cmd+l cmd+d",
+        "command": "workbench.action.executeCode.console",
+        "args": {
+            "langId": "r",
+            "code": "devtools::document()"
+        }
+    },
+    {
+        "key": "cmd+k t",
+        "command": "terminal.focus"
+    },
+    {
+        "key": "cmd+k c",
+        "command": "-workbench.files.action.compareWithClipboard"
+    },
+    {
+        "key": "cmd+k c",
+        "command": "workbench.action.positronConsole.focusConsole"
+    },
+    {
+        "key": "cmd+k f",
+        "command": "-workbench.action.positronConsole.focusConsole"
+    },
+    {
+        "key": "shift+cmd+i",
+        "command": "-workbench.action.chat.openagent",
+        "when": "config.chat.agent.enabled && !chatSetupDisabled && !chatSetupHidden"
+    },
+    {
+        "key": "shift+cmd+i",
+        "command": "-quarto.insertCodeCell",
+        "when": "editorTextFocus && !findInputFocussed && !replaceInputFocussed && editorLangId == 'quarto'"
+    },
+    {
+        "key": "shift+cmd+i",
+        "command": "-positron.insertCodeCell",
+        "when": "editorTextFocus && positron.supportsCodeCells && !findInputFocussed && !replaceInputFocussed"
+    }
+]

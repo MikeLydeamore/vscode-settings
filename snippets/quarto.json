@@ -1,0 +1,64 @@
+{
+	"quarto-insert-solution": {
+		"body": [
+			"::: {.unilur-solution}", "${TM_SELECTED_TEXT}${1}", ":::", "$0"
+		],
+		"description": "Unilur solution"
+	},
+	"quarto-insert-two-columns": {
+		"body": [
+			"::: {.columns}",
+			"::: {.column width='50%'}",
+			"${TM_SELECTED_TEXT}${1}",
+			":::",
+			"::: {.column width='50%'}",
+			"$2",
+			":::",
+			":::",
+			"$0"
+		],
+		"description": "Two columns"
+	},
+	"quarto-insert-image": {
+		"body": [
+			"![]($1){fig-align=\"center\"}", "$0"
+		],
+		"description": "Insert image"
+	},
+	"insert-fenced-div": {
+		"body": [
+			"::: {$1}", "${TM_SELECTED_TEXT}${2}", ":::", "$0"
+		],
+		"description": "Fenced div"
+	},
+	"insert-fragment": {
+		"body": [
+			"::: {.fragment}", "${TM_SELECTED_TEXT}${2}", ":::", "$0"
+		],
+		"description": "Fragment"
+	},
+	"quarto-insert-blue": {
+		"body": [
+			"[${TM_SELECTED_TEXT}${1}]{.monash-blue}$0"
+		],
+		"description": "Monash Blue"
+	},
+	"quarto-insert-green": {
+		"body": [
+			"[${TM_SELECTED_TEXT}${1}]{.monash-green2}$0"
+		],
+		"description": "Monash Green"
+	},
+	"quarto-insert-red": {
+		"body": [
+			"[${TM_SELECTED_TEXT}${1}]{.monash-red2}$0"
+		],
+		"description": "Red"
+	},
+	"quarto-insert-fuschia": {
+		"body": [
+			"[${TM_SELECTED_TEXT}${1}]{.monash-fuchsia2}$0"
+		],
+		"description": "Fuchsia"
+	},
+}
